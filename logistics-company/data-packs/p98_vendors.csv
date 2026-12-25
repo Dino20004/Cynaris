@@ -1,0 +1,13 @@
+vendor_id,vendor,service,data_access,integration,criticality
+VD0001,Vendor 1 (fictional),courier API,financial,web portal,medium
+VD0002,Vendor 2 (fictional),cloud hosting,shipment data,VPN tunnel,medium
+VD0003,Vendor 3 (fictional),cloud hosting,shipment data,API,medium
+VD0004,Vendor 4 (fictional),payroll,customer PII,SFTP,high
+VD0005,Vendor 5 (fictional),cloud hosting,customer PII,SFTP,medium
+VD0006,Vendor 6 (fictional),EDI gateway,financial,VPN tunnel,medium
+VD0007,Vendor 7 (fictional),GPS tracking,customer PII,API,medium
+VD0008,Vendor 8 (fictional),cloud hosting,shipment data,API,medium
+VD0009,Vendor 9 (fictional),courier API,shipment data,web portal,high
+VD0010,Vendor 10 (fictional),payroll,none,API,low
+VD0011,Vendor 11 (fictional),support software,shipment data,VPN tunnel,low
+VD0012,Vendor 12 (fictional),GPS tracking,shipment data,web portal,medium
